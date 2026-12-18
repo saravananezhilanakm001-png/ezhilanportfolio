@@ -1,0 +1,1013 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ezhilan | Personal Portfolio</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #f7f7ff;
+    color: #18213b;
+}
+
+button {
+    border: none;
+    border-radius: 10px;
+    padding: 12px 20px;
+    background: #6548e8;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #ed4ca3;
+}
+
+.container {
+    width: 90%;
+    max-width: 1100px;
+    margin: auto;
+}
+
+.hidden {
+    display: none !important;
+}
+
+/* NAVBAR */
+
+header {
+    background: white;
+    padding: 20px 0;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    border-bottom: 1px solid #eee;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: bold;
+    color: #6548e8;
+}
+
+nav a {
+    text-decoration: none;
+    color: #18213b;
+    margin: 8px;
+    font-weight: bold;
+}
+
+/* HOME */
+
+.hero {
+    padding: 90px 0;
+    background: linear-gradient(
+        135deg,
+        #ede9fe,
+        #fce7f3,
+        #cffafe
+    );
+}
+
+.hero-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 40px;
+}
+
+.hero h1 {
+    font-size: 55px;
+    margin: 20px 0;
+}
+
+.gradient {
+    background: linear-gradient(
+        90deg,
+        #6548e8,
+        #ed4ca3
+    );
+    -webkit-background-clip: text;
+    color: transparent;
+}
+
+.hero p {
+    font-size: 18px;
+    line-height: 1.7;
+    color: #64748b;
+}
+
+.profile-circle {
+    width: 260px;
+    height: 260px;
+    border-radius: 50%;
+    background: linear-gradient(
+        135deg,
+        #6548e8,
+        #ed4ca3
+    );
+    display: grid;
+    place-items: center;
+    color: white;
+    font-size: 100px;
+    font-weight: bold;
+}
+
+.btn {
+    display: inline-block;
+    text-decoration: none;
+    padding: 13px 20px;
+    border-radius: 10px;
+    background: #6548e8;
+    color: white;
+    margin-top: 20px;
+}
+
+/* SECTIONS */
+
+section {
+    padding: 70px 0;
+}
+
+.section-title {
+    text-align: center;
+    font-size: 35px;
+    margin-bottom: 35px;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(
+        auto-fit,
+        minmax(240px, 1fr)
+    );
+    gap: 20px;
+}
+
+.card {
+    background: white;
+    padding: 25px;
+    border-radius: 18px;
+    box-shadow: 0 5px 25px #0000000c;
+    border: 1px solid #eee;
+}
+
+.card h3 {
+    margin-bottom: 15px;
+}
+
+.card p {
+    line-height: 1.7;
+    color: #64748b;
+}
+
+/* SKILLS */
+
+.skills {
+    text-align: center;
+}
+
+.skill {
+    display: inline-block;
+    background: #eeeaff;
+    color: #6548e8;
+    padding: 12px 18px;
+    border-radius: 30px;
+    margin: 8px;
+    font-weight: bold;
+}
+
+/* PROJECTS */
+
+.project-icon {
+    font-size: 40px;
+    margin-bottom: 15px;
+}
+
+/* CONTACT */
+
+.contact-section {
+    background: linear-gradient(
+        135deg,
+        #ede9fe,
+        #fce7f3
+    );
+}
+
+.contact-form {
+    max-width: 600px;
+    margin: auto;
+    background: white;
+    padding: 30px;
+    border-radius: 18px;
+}
+
+.form-group {
+    margin-bottom: 18px;
+}
+
+.form-group label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+.form-group input,
+.form-group textarea {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    font-size: 15px;
+}
+
+.form-group textarea {
+    height: 120px;
+    resize: vertical;
+}
+
+#contactStatus {
+    margin-top: 15px;
+    color: green;
+    font-weight: bold;
+}
+
+/* ADMIN */
+
+.admin-box {
+    max-width: 430px;
+    margin: 30px auto;
+    background: white;
+    padding: 30px;
+    border-radius: 18px;
+    box-shadow: 0 5px 25px #0000000c;
+}
+
+.admin-box input {
+    width: 100%;
+    padding: 13px;
+    margin: 12px 0;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+}
+
+.admin-dashboard {
+    padding: 25px;
+    background: white;
+    border-radius: 18px;
+    margin-top: 30px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+th, td {
+    border-bottom: 1px solid #eee;
+    padding: 12px;
+    text-align: left;
+    word-break: break-word;
+}
+
+th {
+    background: #eeeaff;
+}
+
+.delete-btn {
+    background: #dc3545;
+    padding: 8px 12px;
+}
+
+footer {
+    text-align: center;
+    background: #18213b;
+    color: white;
+    padding: 25px;
+}
+
+@media(max-width:700px) {
+    .hero-content {
+        flex-direction: column-reverse;
+        text-align: center;
+    }
+
+    .hero h1 {
+        font-size: 40px;
+    }
+
+    .profile-circle {
+        width: 190px;
+        height: 190px;
+        font-size: 75px;
+    }
+
+    nav {
+        margin-top: 12px;
+    }
+
+    nav a {
+        display: inline-block;
+    }
+}
+
+@media print {
+    header,
+    footer,
+    .no-print,
+    #contact,
+    #adminLogin,
+    #adminDashboard {
+        display: none !important;
+    }
+
+    body {
+        background: white;
+    }
+
+    section {
+        padding: 20px 0;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+
+<header class="no-print">
+<div class="container navbar">
+
+<div class="logo">
+EZHILAN.
+</div>
+
+<nav>
+<a href="#home">Home</a>
+<a href="#about">About</a>
+<a href="#skills">Skills</a>
+<a href="#projects">Projects</a>
+<a href="#contact">Contact</a>
+
+<button onclick="window.print()">
+Print Portfolio
+</button>
+</nav>
+
+</div>
+</header>
+
+<!-- HOME -->
+
+<main id="portfolio">
+
+<section class="hero" id="home">
+
+<div class="container hero-content">
+
+<div>
+
+<h3>WELCOME TO MY PORTFOLIO</h3>
+
+<h1>
+Hello, I'm
+<span class="gradient">Ezhilan</span>
+</h1>
+
+<p>
+I'm a student and aspiring developer.
+I enjoy programming, learning new technologies,
+and creating useful digital projects.
+</p>
+
+<a href="#projects" class="btn">
+Explore My Work
+</a>
+
+<a href="#contact" class="btn">
+Contact Me
+</a>
+
+</div>
+
+<div class="profile-circle">
+E
+</div>
+
+</div>
+</section>
+
+<!-- ABOUT -->
+
+<section id="about">
+
+<div class="container">
+
+<h2 class="section-title">
+About <span class="gradient">Me</span>
+</h2>
+
+<div class="cards">
+
+<div class="card">
+<h3>Who I Am</h3>
+
+<p>
+I'm Ezhilan, a student interested in programming
+and web development. I enjoy learning new things
+and improving my technical skills.
+</p>
+
+</div>
+
+<div class="card">
+
+<h3>My Goal</h3>
+
+<p>
+My goal is to become a skilled developer
+and create modern websites and applications
+that solve real-world problems.
+</p>
+
+</div>
+
+</div>
+</div>
+</section>
+
+<!-- SKILLS -->
+
+<section id="skills">
+
+<div class="container skills">
+
+<h2 class="section-title">
+My <span class="gradient">Skills</span>
+</h2>
+
+<span class="skill">C Programming</span>
+<span class="skill">HTML</span>
+<span class="skill">CSS</span>
+<span class="skill">JavaScript</span>
+<span class="skill">Problem Solving</span>
+<span class="skill">Teamwork</span>
+<span class="skill">Communication</span>
+
+</div>
+</section>
+
+<!-- PROJECTS -->
+
+<section id="projects">
+
+<div class="container">
+
+<h2 class="section-title">
+My <span class="gradient">Projects</span>
+</h2>
+
+<div class="cards">
+
+<div class="card">
+
+<div class="project-icon">💻</div>
+
+<h3>DecisionLab Pro</h3>
+
+<p>
+A college project for decision support,
+weighted scoring and optimization.
+</p>
+
+</div>
+
+<div class="card">
+
+<div class="project-icon">⌨️</div>
+
+<h3>C Programming</h3>
+
+<p>
+Programming exercises using C language,
+including arrays, structures and functions.
+</p>
+
+</div>
+
+<div class="card">
+
+<div class="project-icon">🌐</div>
+
+<h3>Personal Portfolio</h3>
+
+<p>
+A responsive personal website
+to showcase skills and projects.
+</p>
+
+</div>
+
+</div>
+</div>
+</section>
+
+<!-- CONTACT -->
+
+<section id="contact" class="contact-section">
+
+<div class="container">
+
+<h2 class="section-title">
+Contact <span class="gradient">Me</span>
+</h2>
+
+<form class="contact-form" id="contactForm">
+
+<div class="form-group">
+
+<label>Your Name</label>
+
+<input
+type="text"
+id="visitorName"
+required
+placeholder="Enter your name"
+maxlength="80"
+>
+
+</div>
+
+<div class="form-group">
+
+<label>Email Address</label>
+
+<input
+type="email"
+id="visitorEmail"
+required
+placeholder="Enter your email"
+maxlength="120"
+>
+
+</div>
+
+<div class="form-group">
+
+<label>Your Message</label>
+
+<textarea
+id="visitorMessage"
+required
+placeholder="Write your message"
+maxlength="1500"
+></textarea>
+
+</div>
+
+<button type="submit">
+Submit Message
+</button>
+
+<p id="contactStatus"></p>
+
+</form>
+
+</div>
+</section>
+
+</main>
+
+<!-- ADMIN LOGIN -->
+
+<section id="adminLogin" class="hidden">
+
+<div class="container">
+
+<div class="admin-box">
+
+<h2>Admin Login</h2>
+
+<p>Enter your admin password.</p>
+
+<form id="adminLoginForm">
+
+<input
+type="password"
+id="adminPassword"
+placeholder="Admin Password"
+required
+>
+
+<button type="submit">
+Login
+</button>
+
+<p id="adminError"></p>
+
+</form>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ADMIN DASHBOARD -->
+
+<section id="adminDashboard" class="hidden">
+
+<div class="container">
+
+<div class="admin-dashboard">
+
+<h2>Admin Dashboard</h2>
+
+<br>
+
+<h3>
+Total Messages:
+<span id="totalMessages">0</span>
+</h3>
+
+<div class="no-print">
+
+<br>
+
+<button onclick="window.print()">
+Print Messages
+</button>
+
+<button onclick="exportCSV()">
+Download CSV
+</button>
+
+<button onclick="adminLogout()">
+Logout
+</button>
+
+<button class="delete-btn" onclick="deleteAllMessages()">
+Delete All
+</button>
+
+</div>
+
+<div style="overflow-x:auto">
+
+<table>
+
+<thead>
+
+<tr>
+<th>No</th>
+<th>Name</th>
+<th>Email</th>
+<th>Message</th>
+<th>Date</th>
+<th class="no-print">Action</th>
+</tr>
+
+</thead>
+
+<tbody id="messageTable">
+
+<tr>
+<td colspan="6">No messages found.</td>
+</tr>
+
+</tbody>
+
+</table>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- FOOTER -->
+
+<footer>
+
+<p>
+© 2026 Ezhilan Portfolio.
+All Rights Reserved.
+</p>
+
+<p class="no-print" style="margin-top:12px">
+
+<a
+href="#"
+onclick="openAdmin(event)"
+style="color:white"
+>
+Admin Access
+</a>
+
+</p>
+
+</footer>
+
+<!-- JAVASCRIPT -->
+
+<script>
+
+const STORAGE_KEY = "ezhilan_portfolio_messages_v1";
+
+// Demo password: change before testing.
+const ADMIN_PASSWORD = "portfolio123";
+
+const $ = id => document.getElementById(id);
+
+function getMessages() {
+
+    try {
+        return JSON.parse(
+            localStorage.getItem(STORAGE_KEY) || "[]"
+        );
+    } catch(error) {
+        return [];
+    }
+
+}
+
+function saveMessages(messages) {
+
+    localStorage.setItem(
+        STORAGE_KEY,
+        JSON.stringify(messages)
+    );
+
+}
+
+/* CONTACT FORM */
+
+$("contactForm").addEventListener("submit", function(event) {
+
+    event.preventDefault();
+
+    const message = {
+
+        id: Date.now(),
+
+        name: $("visitorName").value.trim(),
+
+        email: $("visitorEmail").value.trim(),
+
+        message: $("visitorMessage").value.trim(),
+
+        date: new Date().toISOString()
+
+    };
+
+    if(!message.name || !message.email || !message.message) {
+        return;
+    }
+
+    const messages = getMessages();
+
+    messages.unshift(message);
+
+    saveMessages(messages);
+
+    $("contactStatus").textContent =
+        "Thank you! Your message has been saved successfully.";
+
+    $("contactForm").reset();
+
+});
+
+/* ADMIN ACCESS */
+
+function openAdmin(event) {
+
+    event.preventDefault();
+
+    $("portfolio").classList.add("hidden");
+
+    $("adminLogin").classList.remove("hidden");
+
+    $("adminDashboard").classList.add("hidden");
+
+    window.scrollTo(0, 0);
+
+}
+
+/* ADMIN LOGIN */
+
+$("adminLoginForm").addEventListener("submit", function(event) {
+
+    event.preventDefault();
+
+    const password = $("adminPassword").value;
+
+    if(password === ADMIN_PASSWORD) {
+
+        $("adminLogin").classList.add("hidden");
+
+        $("adminDashboard").classList.remove("hidden");
+
+        $("adminError").textContent = "";
+
+        loadMessages();
+
+    } else {
+
+        $("adminError").textContent =
+            "Incorrect password. Try again.";
+
+        $("adminError").style.color = "red";
+
+    }
+
+});
+
+/* LOAD MESSAGES */
+
+function loadMessages() {
+
+    const messages = getMessages();
+
+    $("totalMessages").textContent = messages.length;
+
+    const table = $("messageTable");
+
+    if(messages.length === 0) {
+
+        table.innerHTML =
+            '<tr><td colspan="6">No messages found.</td></tr>';
+
+        return;
+
+    }
+
+    table.innerHTML = messages.map((m, index) => `
+
+        <tr>
+
+            <td>${index + 1}</td>
+
+            <td>${escapeHTML(m.name)}</td>
+
+            <td>${escapeHTML(m.email)}</td>
+
+            <td>${escapeHTML(m.message)}</td>
+
+            <td>${new Date(m.date).toLocaleString()}</td>
+
+            <td class="no-print">
+
+                <button
+                    class="delete-btn"
+                    onclick="deleteMessage(${Number(m.id)})"
+                >
+                    Delete
+                </button>
+
+            </td>
+
+        </tr>
+
+    `).join("");
+
+}
+
+/* SAFE TEXT */
+
+function escapeHTML(value) {
+
+    return String(value ?? "").replace(/[&<>"']/g, char => ({
+        "&": "&amp;",
+        "<": "&lt;",
+        ">": "&gt;",
+        '"': "&quot;",
+        "'": "&#39;"
+    }[char]));
+
+}
+
+/* DELETE ONE MESSAGE */
+
+function deleteMessage(id) {
+
+    if(!confirm("Delete this message?")) {
+        return;
+    }
+
+    const messages = getMessages().filter(
+        message => message.id !== id
+    );
+
+    saveMessages(messages);
+
+    loadMessages();
+
+}
+
+/* DELETE ALL MESSAGES */
+
+function deleteAllMessages() {
+
+    if(!confirm("Are you sure you want to delete all messages?")) {
+        return;
+    }
+
+    saveMessages([]);
+
+    loadMessages();
+
+}
+
+/* EXPORT CSV */
+
+function exportCSV() {
+
+    const messages = getMessages();
+
+    const headers = [
+        "Name",
+        "Email",
+        "Message",
+        "Date"
+    ];
+
+    const rows = messages.map(m => [
+        m.name,
+        m.email,
+        m.message,
+        m.date
+    ]);
+
+    const csv = [headers, ...rows]
+        .map(row =>
+            row.map(value =>
+                '"' + String(value ?? "").replace(/"/g, '""') + '"'
+            ).join(",")
+        )
+        .join("\r\n");
+
+    const blob = new Blob(
+        ["\uFEFF" + csv],
+        {type: "text/csv;charset=utf-8"}
+    );
+
+    const url = URL.createObjectURL(blob);
+
+    const link = document.createElement("a");
+
+    link.href = url;
+
+    link.download = "ezhilan-messages.csv";
+
+    link.click();
+
+    URL.revokeObjectURL(url);
+
+}
+
+/* ADMIN LOGOUT */
+
+function adminLogout() {
+
+    $("adminDashboard").classList.add("hidden");
+
+    $("adminLogin").classList.add("hidden");
+
+    $("portfolio").classList.remove("hidden");
+
+    $("adminPassword").value = "";
+
+    window.scrollTo(0, 0);
+
+}
+
+</script>
+
+</body>
+</html>
